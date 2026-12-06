@@ -78,14 +78,14 @@ const GADGETS = {
 const HOST = { page: 0x130000, free: 0x130730, last: 0x131000 };
 
 const TUNE = {
-  sprays: 192,
+  sprays: 96,
   object: 128,
   window: 0x4000,
   entries: 420,
   stride: 0x80,
-  seed: 64,
-  spare: 8,
-  units: 15,
+  seed: 32,
+  spare: 4,
+  units: 8,
   batch: 60,
   ceiling: 63,
 };
